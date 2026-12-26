@@ -1,1 +1,0 @@
-import{t}from"./flowGraphAsyncExecutionBlock-CV1VWxGm.js";var e=class extends t{constructor(){super(...arguments),this.initPriority=0,this.type=`NoTrigger`}_execute(t){t._notifyExecuteNode(this),this.done._activateSignal(t)}};export{e as t};

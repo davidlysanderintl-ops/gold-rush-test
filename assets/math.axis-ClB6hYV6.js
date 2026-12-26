@@ -1,1 +1,0 @@
-import{a as e}from"./math.vector-DBGr-f65.js";var t;{let e=t||={};e[e.LOCAL=0]=`LOCAL`,e[e.WORLD=1]=`WORLD`,e[e.BONE=2]=`BONE`}var n=class{};n.X=new e(1,0,0),n.Y=new e(0,1,0),n.Z=new e(0,0,1);var r;{let e=r||={};e[e.X=0]=`X`,e[e.Y=1]=`Y`,e[e.Z=2]=`Z`}export{n as t};

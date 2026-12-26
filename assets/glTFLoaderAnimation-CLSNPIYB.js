@@ -1,1 +1,0 @@
-export{t as AnimationPropertyInfo,n as TransformNodeAnimationPropertyInfo,r as WeightAnimationPropertyInfo,i as getQuaternion,a as getVector3,o as getWeights}from"./glTFLoaderAnimation-VPi3n57e.js";
