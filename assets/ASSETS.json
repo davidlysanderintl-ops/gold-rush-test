@@ -1,0 +1,1120 @@
+{
+ "generated": "2026-12-26T12:11:47.997Z",
+ "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)",
+ "pipeline": "glTF-Transform weld+simplify(meshoptimizer)+quantize, textures resized JPEG via sharp; no Blender available in VM",
+ "models": [
+  {
+   "file": "assets/models/fir_sapling.glb",
+   "source": "Poly Haven",
+   "id": "fir_sapling",
+   "name": "Fir Sapling",
+   "url": "https://polyhaven.com/a/fir_sapling",
+   "licence": "CC0",
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "originalTris": 433021,
+   "optimisedTris": 5284,
+   "textures": [
+    {
+     "name": "fir_sapling_branches_diff",
+     "mime": "image/jpeg",
+     "size": 7955
+    },
+    {
+     "name": "fir_sapling_twigs_diff",
+     "mime": "image/jpeg",
+     "size": 4890
+    }
+   ],
+   "texturePx": 256,
+   "keptNormalArm": false,
+   "bytes": 179924,
+   "optimisation": "simplify ratio 0.0139 to ~6000 tris, weld, quantize, textures 256px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/pine_sapling_small.glb",
+   "source": "Poly Haven",
+   "id": "pine_sapling_small",
+   "name": "Pine Sapling Small",
+   "url": "https://polyhaven.com/a/pine_sapling_small",
+   "licence": "CC0",
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "originalTris": 398144,
+   "optimisedTris": 5842,
+   "textures": [
+    {
+     "name": "pine_sapling_small_bark_diff",
+     "mime": "image/jpeg",
+     "size": 6285
+    },
+    {
+     "name": "pine_sapling_small_twig_diff",
+     "mime": "image/jpeg",
+     "size": 9832
+    }
+   ],
+   "texturePx": 256,
+   "keptNormalArm": false,
+   "bytes": 158564,
+   "optimisation": "simplify ratio 0.0151 to ~6000 tris, weld, quantize, textures 256px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/shrub_03.glb",
+   "source": "Poly Haven",
+   "id": "shrub_03",
+   "name": "Shrub 03",
+   "url": "https://polyhaven.com/a/shrub_03",
+   "licence": "CC0",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "originalTris": 8287,
+   "optimisedTris": 2194,
+   "textures": [
+    {
+     "name": "shrub_03_diff",
+     "mime": "image/jpeg",
+     "size": 9005
+    }
+   ],
+   "texturePx": 256,
+   "keptNormalArm": false,
+   "bytes": 37396,
+   "optimisation": "simplify ratio 0.2655 to ~2200 tris, weld, quantize, textures 256px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/shrub_04.glb",
+   "source": "Poly Haven",
+   "id": "shrub_04",
+   "name": "Shrub 04",
+   "url": "https://polyhaven.com/a/shrub_04",
+   "licence": "CC0",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "originalTris": 27327,
+   "optimisedTris": 2161,
+   "textures": [
+    {
+     "name": "shrub_04_diff",
+     "mime": "image/jpeg",
+     "size": 7841
+    }
+   ],
+   "texturePx": 256,
+   "keptNormalArm": false,
+   "bytes": 44760,
+   "optimisation": "simplify ratio 0.0805 to ~2200 tris, weld, quantize, textures 256px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/fern_02.glb",
+   "source": "Poly Haven",
+   "id": "fern_02",
+   "name": "Fern 02",
+   "url": "https://polyhaven.com/a/fern_02",
+   "licence": "CC0",
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "originalTris": 6232,
+   "optimisedTris": 1796,
+   "textures": [
+    {
+     "name": "fern_02_diff-fern_02_alpha",
+     "mime": "image/jpeg",
+     "size": 5341
+    }
+   ],
+   "texturePx": 256,
+   "keptNormalArm": false,
+   "bytes": 26884,
+   "optimisation": "simplify ratio 0.2888 to ~1800 tris, weld, quantize, textures 256px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/rock_07.glb",
+   "source": "Poly Haven",
+   "id": "rock_07",
+   "name": "Rock 07",
+   "url": "https://polyhaven.com/a/rock_07",
+   "licence": "CC0",
+   "authors": [
+    "Jenelle van Heerden"
+   ],
+   "originalTris": 14844,
+   "optimisedTris": 2000,
+   "textures": [
+    {
+     "name": "rock_07_diff",
+     "mime": "image/jpeg",
+     "size": 21111
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 43152,
+   "optimisation": "simplify ratio 0.1347 to ~2000 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/rock_09.glb",
+   "source": "Poly Haven",
+   "id": "rock_09",
+   "name": "Rock 09",
+   "url": "https://polyhaven.com/a/rock_09",
+   "licence": "CC0",
+   "authors": [
+    "Jenelle van Heerden"
+   ],
+   "originalTris": 12416,
+   "optimisedTris": 2000,
+   "textures": [
+    {
+     "name": "rock_09_diff",
+     "mime": "image/jpeg",
+     "size": 17729
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 35376,
+   "optimisation": "simplify ratio 0.1611 to ~2000 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/rock_face_01.glb",
+   "source": "Poly Haven",
+   "id": "rock_face_01",
+   "name": "Rock Face 01",
+   "url": "https://polyhaven.com/a/rock_face_01",
+   "licence": "CC0",
+   "authors": [
+    "Dario Barresi"
+   ],
+   "originalTris": 20174,
+   "optimisedTris": 2800,
+   "textures": [
+    {
+     "name": "rock_face_01_diff",
+     "mime": "image/jpeg",
+     "size": 28040
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 52064,
+   "optimisation": "simplify ratio 0.1388 to ~2800 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/tree_stump_01.glb",
+   "source": "Poly Haven",
+   "id": "tree_stump_01",
+   "name": "Tree Stump 01",
+   "url": "https://polyhaven.com/a/tree_stump_01",
+   "licence": "CC0",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "originalTris": 41046,
+   "optimisedTris": 1999,
+   "textures": [
+    {
+     "name": "tree_stump_01_diff",
+     "mime": "image/jpeg",
+     "size": 28822
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 49924,
+   "optimisation": "simplify ratio 0.0487 to ~2000 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/dead_tree_trunk.glb",
+   "source": "Poly Haven",
+   "id": "dead_tree_trunk",
+   "name": "Dead Tree Trunk",
+   "url": "https://polyhaven.com/a/dead_tree_trunk",
+   "licence": "CC0",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "originalTris": 101802,
+   "optimisedTris": 3200,
+   "textures": [
+    {
+     "name": "dead_tree_trunk_diff",
+     "mime": "image/jpeg",
+     "size": 19801
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 46184,
+   "optimisation": "simplify ratio 0.0314 to ~3200 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/wooden_barrels_01.glb",
+   "source": "Poly Haven",
+   "id": "wooden_barrels_01",
+   "name": "Wooden Barrels 01",
+   "url": "https://polyhaven.com/a/wooden_barrels_01",
+   "licence": "CC0",
+   "authors": [
+    "James Ray Cock"
+   ],
+   "originalTris": 33142,
+   "optimisedTris": 5842,
+   "textures": [
+    {
+     "name": "wooden_barrels_01_barrel01_diff",
+     "mime": "image/jpeg",
+     "size": 17129
+    },
+    {
+     "name": "wooden_barrels_01_barrel02_diff",
+     "mime": "image/jpeg",
+     "size": 18864
+    },
+    {
+     "name": "wooden_barrels_01_pieces_diff",
+     "mime": "image/jpeg",
+     "size": 22032
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 155108,
+   "optimisation": "simplify ratio 0.1358 to ~4500 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/wooden_crate_01.glb",
+   "source": "Poly Haven",
+   "id": "wooden_crate_01",
+   "name": "Wooden Crate 01",
+   "url": "https://polyhaven.com/a/wooden_crate_01",
+   "licence": "CC0",
+   "authors": [
+    "James Ray Cock"
+   ],
+   "originalTris": 6576,
+   "optimisedTris": 2196,
+   "textures": [
+    {
+     "name": "wooden_crate_01_diff",
+     "mime": "image/jpeg",
+     "size": 19872
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 43480,
+   "optimisation": "simplify ratio 0.3345 to ~2200 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/wooden_crate_02.glb",
+   "source": "Poly Haven",
+   "id": "wooden_crate_02",
+   "name": "Wooden Crate 02",
+   "url": "https://polyhaven.com/a/wooden_crate_02",
+   "licence": "CC0",
+   "authors": [
+    "James Ray Cock",
+    "Jurita Burger"
+   ],
+   "originalTris": 5176,
+   "optimisedTris": 2198,
+   "textures": [
+    {
+     "name": "wooden_crate_02_diff",
+     "mime": "image/jpeg",
+     "size": 22249
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 44900,
+   "optimisation": "simplify ratio 0.4250 to ~2200 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/wooden_bucket_01.glb",
+   "source": "Poly Haven",
+   "id": "wooden_bucket_01",
+   "name": "Wooden Bucket 01",
+   "url": "https://polyhaven.com/a/wooden_bucket_01",
+   "licence": "CC0",
+   "authors": [
+    "James Ray Cock"
+   ],
+   "originalTris": 5116,
+   "optimisedTris": 1997,
+   "textures": [
+    {
+     "name": "wooden_bucket_01_diff",
+     "mime": "image/jpeg",
+     "size": 20579
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 45688,
+   "optimisation": "simplify ratio 0.3909 to ~2000 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/brass_pan_01.glb",
+   "source": "Poly Haven",
+   "id": "brass_pan_01",
+   "name": "Brass Pan 01",
+   "url": "https://polyhaven.com/a/brass_pan_01",
+   "licence": "CC0",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "originalTris": 4340,
+   "optimisedTris": 1999,
+   "textures": [
+    {
+     "name": "brass_pan_01_nor_gl",
+     "mime": "image/jpeg",
+     "size": 28370
+    },
+    {
+     "name": "brass_pan_01_diff",
+     "mime": "image/jpeg",
+     "size": 32012
+    },
+    {
+     "name": "brass_pan_01_metal-brass_pan_01_rough",
+     "mime": "image/jpeg",
+     "size": 32890
+    }
+   ],
+   "texturePx": 512,
+   "keptNormalArm": true,
+   "bytes": 111776,
+   "optimisation": "simplify ratio 0.4608 to ~2000 tris, weld, quantize, textures 512px JPEG q72"
+  },
+  {
+   "file": "assets/models/wooden_picnic_table.glb",
+   "source": "Poly Haven",
+   "id": "wooden_picnic_table",
+   "name": "Wooden Picnic Table",
+   "url": "https://polyhaven.com/a/wooden_picnic_table",
+   "licence": "CC0",
+   "authors": [
+    "Ulan Cabanilla"
+   ],
+   "originalTris": 10210,
+   "optimisedTris": 3198,
+   "textures": [
+    {
+     "name": "wooden_picnic_table_bottom_diff",
+     "mime": "image/jpeg",
+     "size": 19115
+    },
+    {
+     "name": "wooden_picnic_table_top_diff",
+     "mime": "image/jpeg",
+     "size": 18700
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 71872,
+   "optimisation": "simplify ratio 0.3134 to ~3200 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/wooden_lantern_01.glb",
+   "source": "Poly Haven",
+   "id": "wooden_lantern_01",
+   "name": "Wooden Lantern 01",
+   "url": "https://polyhaven.com/a/wooden_lantern_01",
+   "licence": "CC0",
+   "authors": [
+    "James Ray Cock"
+   ],
+   "originalTris": 8321,
+   "optimisedTris": 2232,
+   "textures": [
+    {
+     "name": "wooden_lantern_01_diff",
+     "mime": "image/jpeg",
+     "size": 20721
+    },
+    {
+     "name": "wooden_lantern_01_glass_diff-wooden_lantern_01_glass_opacity",
+     "mime": "image/jpeg",
+     "size": 8395
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 62132,
+   "optimisation": "simplify ratio 0.2644 to ~2200 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/rusted_spade_01.glb",
+   "source": "Poly Haven",
+   "id": "rusted_spade_01",
+   "name": "Rusted Spade 01",
+   "url": "https://polyhaven.com/a/rusted_spade_01",
+   "licence": "CC0",
+   "authors": [
+    "Blemonade"
+   ],
+   "originalTris": 11436,
+   "optimisedTris": 2600,
+   "textures": [
+    {
+     "name": "rusted_spade_01_diff",
+     "mime": "image/jpeg",
+     "size": 19405
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 41628,
+   "optimisation": "simplify ratio 0.2274 to ~2600 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/picke_dirty_01.glb",
+   "source": "Poly Haven",
+   "id": "picke_dirty_01",
+   "name": "Picke Dirty 01",
+   "url": "https://polyhaven.com/a/picke_dirty_01",
+   "licence": "CC0",
+   "authors": [
+    "Dennis Halbeck"
+   ],
+   "originalTris": 6196,
+   "optimisedTris": 2200,
+   "textures": [
+    {
+     "name": "picke_dirty_01_diff",
+     "mime": "image/jpeg",
+     "size": 19380
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 38184,
+   "optimisation": "simplify ratio 0.3551 to ~2200 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/garden_gloves_01.glb",
+   "source": "Poly Haven",
+   "id": "garden_gloves_01",
+   "name": "Garden Gloves 01",
+   "url": "https://polyhaven.com/a/garden_gloves_01",
+   "licence": "CC0",
+   "authors": [
+    "Satyaki Mandal"
+   ],
+   "originalTris": 6822,
+   "optimisedTris": 3400,
+   "textures": [
+    {
+     "name": "garden_gloves_01_nor_gl",
+     "mime": "image/jpeg",
+     "size": 75119
+    },
+    {
+     "name": "garden_gloves_01_diff",
+     "mime": "image/jpeg",
+     "size": 39510
+    },
+    {
+     "name": "garden_gloves_01_rough",
+     "mime": "image/jpeg",
+     "size": 65879
+    }
+   ],
+   "texturePx": 512,
+   "keptNormalArm": true,
+   "bytes": 209104,
+   "optimisation": "simplify ratio 0.4984 to ~3400 tris, weld, quantize, textures 512px JPEG q72"
+  },
+  {
+   "file": "assets/models/stone_fire_pit.glb",
+   "source": "Poly Haven",
+   "id": "stone_fire_pit",
+   "name": "Stone Fire Pit",
+   "url": "https://polyhaven.com/a/stone_fire_pit",
+   "licence": "CC0",
+   "authors": [
+    "Sebastian Platen"
+   ],
+   "originalTris": 3887,
+   "optimisedTris": 2599,
+   "textures": [
+    {
+     "name": "stone_fire_pit_diff",
+     "mime": "image/jpeg",
+     "size": 23023
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 45576,
+   "optimisation": "simplify ratio 0.6689 to ~2600 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/modular_wooden_pier.glb",
+   "source": "Poly Haven",
+   "id": "modular_wooden_pier",
+   "name": "Modular Wooden Pier",
+   "url": "https://polyhaven.com/a/modular_wooden_pier",
+   "licence": "CC0",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "originalTris": 84780,
+   "optimisedTris": 11988,
+   "textures": [
+    {
+     "name": "modular_wooden_pier_poles_diff",
+     "mime": "image/jpeg",
+     "size": 24670
+    },
+    {
+     "name": "modular_wooden_pier_planks_diff",
+     "mime": "image/jpeg",
+     "size": 25461
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 179240,
+   "optimisation": "simplify ratio 0.1415 to ~12000 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/portable_generator.glb",
+   "source": "Poly Haven",
+   "id": "portable_generator",
+   "name": "Portable Generator",
+   "url": "https://polyhaven.com/a/portable_generator",
+   "licence": "CC0",
+   "authors": [
+    "James Ray Cock"
+   ],
+   "originalTris": 26419,
+   "optimisedTris": 6522,
+   "textures": [
+    {
+     "name": "portable_generator_spec",
+     "mime": "image/jpeg",
+     "size": 2270
+    },
+    {
+     "name": "portable_generator_diff",
+     "mime": "image/jpeg",
+     "size": 29606
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 128044,
+   "optimisation": "simplify ratio 0.2460 to ~6500 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "file": "assets/models/modular_industrial_pipes_01.glb",
+   "source": "Poly Haven",
+   "id": "modular_industrial_pipes_01",
+   "name": "Modular Industrial Pipes 01",
+   "url": "https://polyhaven.com/a/modular_industrial_pipes_01",
+   "licence": "CC0",
+   "authors": [
+    "Jorge Camacho"
+   ],
+   "originalTris": 12340,
+   "optimisedTris": 5731,
+   "textures": [
+    {
+     "name": "modular_industrial_pipes_01_group01_diff",
+     "mime": "image/jpeg",
+     "size": 18654
+    },
+    {
+     "name": "modular_industrial_pipes_01_group02_diff",
+     "mime": "image/jpeg",
+     "size": 19341
+    }
+   ],
+   "texturePx": 384,
+   "keptNormalArm": false,
+   "bytes": 117052,
+   "optimisation": "simplify ratio 0.4457 to ~5500 tris, weld, quantize, textures 384px JPEG q72 , normal/ARM dropped (distant prop)"
+  },
+  {
+   "id": "wooden-log-cabin",
+   "file": "assets/models/wooden-log-cabin.glb",
+   "source": "Mint free 3D models",
+   "url": "https://mint.gg/free-3d-models/wooden-log-cabin",
+   "licence": "CC0 1.0 Universal",
+   "originalTris": 19954,
+   "optimisedTris": 9000,
+   "bytes": 220448,
+   "boundsSize": [
+    1.92,
+    1.58,
+    1.66
+   ],
+   "boundsMin": [
+    -0.96,
+    -0.78,
+    -0.83
+   ],
+   "textures": [
+    {
+     "name": "diffuse",
+     "mime": "image/jpeg",
+     "size": 36474,
+     "px": 512
+    },
+    {
+     "name": "orm",
+     "mime": "image/jpeg",
+     "size": 18298,
+     "px": 512
+    },
+    {
+     "name": "normal",
+     "mime": "image/jpeg",
+     "size": 7199,
+     "px": 512
+    }
+   ],
+   "optimisation": "weld+simplify(meshopt)+join+dedup+prune+textureCompress jpeg resize+quantize+EXT_meshopt_compression"
+  },
+  {
+   "id": "a-frame-canvas-tent",
+   "file": "assets/models/a-frame-canvas-tent.glb",
+   "source": "Mint free 3D models",
+   "url": "https://mint.gg/free-3d-models/a-frame-canvas-tent",
+   "licence": "CC0 1.0 Universal",
+   "originalTris": 19648,
+   "optimisedTris": 5000,
+   "bytes": 117324,
+   "boundsSize": [
+    1.92,
+    1.26,
+    1.78
+   ],
+   "boundsMin": [
+    -0.95,
+    -0.63,
+    -0.88
+   ],
+   "textures": [
+    {
+     "name": "diffuse",
+     "mime": "image/jpeg",
+     "size": 17201,
+     "px": 384
+    },
+    {
+     "name": "orm",
+     "mime": "image/jpeg",
+     "size": 15595,
+     "px": 384
+    },
+    {
+     "name": "normal",
+     "mime": "image/jpeg",
+     "size": 2176,
+     "px": 384
+    }
+   ],
+   "optimisation": "weld+simplify(meshopt)+join+dedup+prune+textureCompress jpeg resize+quantize+EXT_meshopt_compression"
+  },
+  {
+   "id": "campfire-tripod-cooking-pot",
+   "file": "assets/models/campfire-tripod-cooking-pot.glb",
+   "source": "Mint free 3D models",
+   "url": "https://mint.gg/free-3d-models/campfire-tripod-cooking-pot",
+   "licence": "CC0 1.0 Universal",
+   "originalTris": 19352,
+   "optimisedTris": 4000,
+   "bytes": 100084,
+   "boundsSize": [
+    1.57,
+    1.89,
+    1.36
+   ],
+   "boundsMin": [
+    -0.78,
+    -0.94,
+    -0.67
+   ],
+   "textures": [
+    {
+     "name": "diffuse",
+     "mime": "image/jpeg",
+     "size": 16933,
+     "px": 384
+    },
+    {
+     "name": "orm",
+     "mime": "image/jpeg",
+     "size": 27863,
+     "px": 384
+    },
+    {
+     "name": "normal",
+     "mime": "image/jpeg",
+     "size": 4144,
+     "px": 384
+    }
+   ],
+   "optimisation": "weld+simplify(meshopt)+join+dedup+prune+textureCompress jpeg resize+quantize+EXT_meshopt_compression"
+  },
+  {
+   "id": "tall-green-pine-tree",
+   "file": "assets/models/tall-green-pine-tree.glb",
+   "source": "Mint free 3D models",
+   "url": "https://mint.gg/free-3d-models/tall-green-pine-tree",
+   "licence": "CC0 1.0 Universal",
+   "originalTris": 19762,
+   "optimisedTris": 5892,
+   "bytes": 124164,
+   "boundsSize": [
+    0.88,
+    1.89,
+    0.87
+   ],
+   "boundsMin": [
+    -0.44,
+    -0.95,
+    -0.44
+   ],
+   "textures": [
+    {
+     "name": "diffuse",
+     "mime": "image/jpeg",
+     "size": 11220,
+     "px": 256
+    },
+    {
+     "name": "orm",
+     "mime": "image/jpeg",
+     "size": 8077,
+     "px": 256
+    },
+    {
+     "name": "normal",
+     "mime": "image/jpeg",
+     "size": 1441,
+     "px": 256
+    }
+   ],
+   "optimisation": "weld+simplify(meshopt)+join+dedup+prune+textureCompress jpeg resize+quantize+EXT_meshopt_compression"
+  },
+  {
+   "id": "ponderosa-pine-tree",
+   "file": "assets/models/ponderosa-pine-tree.glb",
+   "source": "Mint free 3D models",
+   "url": "https://mint.gg/free-3d-models/ponderosa-pine-tree",
+   "licence": "CC0 1.0 Universal",
+   "originalTris": 18722,
+   "optimisedTris": 8436,
+   "bytes": 175664,
+   "boundsSize": [
+    1.21,
+    1.87,
+    1.06
+   ],
+   "boundsMin": [
+    -0.61,
+    -0.95,
+    -0.53
+   ],
+   "textures": [
+    {
+     "name": "diffuse",
+     "mime": "image/jpeg",
+     "size": 12697,
+     "px": 256
+    },
+    {
+     "name": "orm",
+     "mime": "image/jpeg",
+     "size": 6649,
+     "px": 256
+    },
+    {
+     "name": "normal",
+     "mime": "image/jpeg",
+     "size": 1713,
+     "px": 256
+    }
+   ],
+   "optimisation": "weld+simplify(meshopt)+join+dedup+prune+textureCompress jpeg resize+quantize+EXT_meshopt_compression"
+  },
+  {
+   "id": "blue-spruce-tree",
+   "file": "assets/models/blue-spruce-tree.glb",
+   "source": "Mint free 3D models",
+   "url": "https://mint.gg/free-3d-models/blue-spruce-tree",
+   "licence": "CC0 1.0 Universal",
+   "originalTris": 19634,
+   "optimisedTris": 8706,
+   "bytes": 186580,
+   "boundsSize": [
+    1.16,
+    1.88,
+    1.16
+   ],
+   "boundsMin": [
+    -0.58,
+    -0.95,
+    -0.58
+   ],
+   "textures": [
+    {
+     "name": "diffuse",
+     "mime": "image/jpeg",
+     "size": 15551,
+     "px": 256
+    },
+    {
+     "name": "orm",
+     "mime": "image/jpeg",
+     "size": 6613,
+     "px": 256
+    },
+    {
+     "name": "normal",
+     "mime": "image/jpeg",
+     "size": 3963,
+     "px": 256
+    }
+   ],
+   "optimisation": "weld+simplify(meshopt)+join+dedup+prune+textureCompress jpeg resize+quantize+EXT_meshopt_compression"
+  },
+  {
+   "id": "snowy-mountain-peak",
+   "file": "assets/models/snowy-mountain-peak.glb",
+   "source": "Mint free 3D models",
+   "url": "https://mint.gg/free-3d-models/snowy-mountain-peak",
+   "licence": "CC0 1.0 Universal",
+   "originalTris": 18618,
+   "optimisedTris": 6000,
+   "bytes": 115392,
+   "boundsSize": [
+    1.91,
+    1.59,
+    1.91
+   ],
+   "boundsMin": [
+    -0.96,
+    -0.79,
+    -0.96
+   ],
+   "textures": [
+    {
+     "name": "diffuse",
+     "mime": "image/jpeg",
+     "size": 23366,
+     "px": 384
+    },
+    {
+     "name": "orm",
+     "mime": "image/jpeg",
+     "size": 16915,
+     "px": 384
+    },
+    {
+     "name": "normal",
+     "mime": "image/jpeg",
+     "size": 4957,
+     "px": 384
+    }
+   ],
+   "optimisation": "weld+simplify(meshopt)+join+dedup+prune+textureCompress jpeg resize+quantize+EXT_meshopt_compression"
+  },
+  {
+   "id": "reindeer-antlers-headband",
+   "file": "assets/models/reindeer-antlers-headband.glb",
+   "source": "Mint free 3D models",
+   "url": "https://mint.gg/free-3d-models/reindeer-antlers-headband",
+   "licence": "CC0 1.0 Universal",
+   "originalTris": 19178,
+   "optimisedTris": 2000,
+   "bytes": 54904,
+   "boundsSize": [
+    1.81,
+    1.89,
+    0.31
+   ],
+   "boundsMin": [
+    -0.91,
+    -0.95,
+    -0.15
+   ],
+   "textures": [
+    {
+     "name": "diffuse",
+     "mime": "image/jpeg",
+     "size": 11451,
+     "px": 256
+    },
+    {
+     "name": "orm",
+     "mime": "image/jpeg",
+     "size": 12685,
+     "px": 256
+    },
+    {
+     "name": "normal",
+     "mime": "image/jpeg",
+     "size": 1791,
+     "px": 256
+    }
+   ],
+   "optimisation": "weld+simplify(meshopt)+join+dedup+prune+textureCompress jpeg resize+quantize+EXT_meshopt_compression"
+  }
+ ],
+ "textures": [
+  {
+   "source": "Poly Haven",
+   "id": "leafy_grass",
+   "alias": "ground",
+   "url": "https://polyhaven.com/a/leafy_grass",
+   "licence": "CC0",
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "maps": {
+    "diff": {
+     "file": "assets/textures/ground_diff.jpg",
+     "bytes": 52277,
+     "px": 512
+    },
+    "nor": {
+     "file": "assets/textures/ground_nor.jpg",
+     "bytes": 57962,
+     "px": 512
+    },
+    "arm": {
+     "file": "assets/textures/ground_arm.jpg",
+     "bytes": 29692,
+     "px": 512
+    }
+   }
+  },
+  {
+   "source": "Poly Haven",
+   "id": "dry_riverbed_rock",
+   "alias": "riverbed",
+   "url": "https://polyhaven.com/a/dry_riverbed_rock",
+   "licence": "CC0",
+   "authors": [
+    "Amal Kumar"
+   ],
+   "maps": {
+    "diff": {
+     "file": "assets/textures/riverbed_diff.jpg",
+     "bytes": 53467,
+     "px": 512
+    },
+    "nor": {
+     "file": "assets/textures/riverbed_nor.jpg",
+     "bytes": 47529,
+     "px": 512
+    },
+    "arm": {
+     "file": "assets/textures/riverbed_arm.jpg",
+     "bytes": 31247,
+     "px": 512
+    }
+   }
+  },
+  {
+   "source": "Poly Haven",
+   "id": "weathered_brown_planks",
+   "alias": "planks",
+   "url": "https://polyhaven.com/a/weathered_brown_planks",
+   "licence": "CC0",
+   "authors": [
+    "Dimitrios Savva",
+    "Rico Cilliers"
+   ],
+   "maps": {
+    "diff": {
+     "file": "assets/textures/planks_diff.jpg",
+     "bytes": 35705,
+     "px": 512
+    },
+    "nor": {
+     "file": "assets/textures/planks_nor.jpg",
+     "bytes": 23569,
+     "px": 512
+    },
+    "arm": {
+     "file": "assets/textures/planks_arm.jpg",
+     "bytes": 29067,
+     "px": 512
+    }
+   }
+  },
+  {
+   "source": "Poly Haven",
+   "id": "roof_planks",
+   "alias": "roof",
+   "url": "https://polyhaven.com/a/roof_planks",
+   "licence": "CC0",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "maps": {
+    "diff": {
+     "file": "assets/textures/roof_diff.jpg",
+     "bytes": 28135,
+     "px": 512
+    },
+    "nor": {
+     "file": "assets/textures/roof_nor.jpg",
+     "bytes": 6988,
+     "px": 512
+    },
+    "arm": {
+     "file": "assets/textures/roof_arm.jpg",
+     "bytes": 7613,
+     "px": 512
+    }
+   }
+  },
+  {
+   "source": "Poly Haven",
+   "id": "pine_bark",
+   "alias": "bark",
+   "url": "https://polyhaven.com/a/pine_bark",
+   "licence": "CC0",
+   "authors": [
+    "Dimitrios Savva"
+   ],
+   "maps": {
+    "diff": {
+     "file": "assets/textures/bark_diff.jpg",
+     "bytes": 37892,
+     "px": 512
+    },
+    "nor": {
+     "file": "assets/textures/bark_nor.jpg",
+     "bytes": 53127,
+     "px": 512
+    },
+    "arm": {
+     "file": "assets/textures/bark_arm.jpg",
+     "bytes": 30807,
+     "px": 512
+    }
+   }
+  }
+ ],
+ "note": "Poly Haven + Mint CC0; meshopt decoder MIT bundled locally, no CDN"
+}

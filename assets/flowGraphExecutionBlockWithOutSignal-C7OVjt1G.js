@@ -1,0 +1,1 @@
+import{t}from"./flowGraphExecutionBlock-B272d09n.js";var e=class extends t{constructor(t){super(t),this.out=this._registerSignalOutput(`out`)}};export{e as t};

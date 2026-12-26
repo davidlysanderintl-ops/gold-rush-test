@@ -1,9 +1,66 @@
-<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>淘金 GOLD RUSH</title>
-<style>html,body{color:#f2ead8;background:#17130d;height:100%;margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif;overflow:hidden}#c{touch-action:none;width:100%;height:100%;display:block}.hud{z-index:5;position:fixed}.panel{-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);background:#14100ad1;border:1px solid #8a6d3b;border-radius:12px;padding:8px 12px}#stats{top:calc(env(safe-area-inset-top) + 8px);font-size:14px;line-height:1.5;left:10px}#stats b{color:#e8c15a}#goal{top:calc(env(safe-area-inset-top) + 8px);text-align:right;font-size:13px;right:10px}button{color:#f2ead8;background:#3a2f1c;border:1px solid #c3b091;border-radius:10px;padding:9px 13px;font-size:14px}button:active{background:#6b5426}button:disabled{opacity:.45}#actions{bottom:calc(env(safe-area-inset-bottom) + 14px);flex-wrap:wrap;justify-content:center;gap:8px;max-width:96vw;display:flex;left:50%;transform:translate(-50%)}#prompt{text-align:center;max-width:92vw;font-size:15px;bottom:110px;left:50%;transform:translate(-50%)}#joy{bottom:calc(env(safe-area-inset-bottom) + 70px);background:#c3b09129;border:1px solid #c3b09180;border-radius:50%;width:104px;height:104px;left:18px}#knob{background:#e8c15abf;border-radius:50%;width:40px;height:40px;position:absolute;top:32px;left:32px}#sheet{z-index:9;background:#0000008c;justify-content:center;align-items:center;display:none;top:0;bottom:0;left:0;right:0}#sheet .panel{width:min(520px,92vw);max-height:86vh;overflow:auto}.row{border-bottom:1px solid #4a3d24;align-items:center;gap:10px;padding:7px 0;display:flex}.row img{object-fit:cover;border-radius:8px;width:44px;height:44px}.row .grow{flex:1}#toast{color:#e8c15a;text-align:center;font-size:17px;display:none;top:18%;left:50%;transform:translate(-50%)}small{color:#c3b091}</style>  <script type="module" crossorigin src="./assets/index-6_eqBzGM.js"></script>
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>淘金 GOLD RUSH</title>
+<style>:root{--ink:#14161a;--panel:#121418c7;--line:#c3b0916b;--gold:#c9a24d;--gold2:#e8c15a;--bone:#f2ecdd;--khaki:#c3b091;--muted:#a99f8a}html,body{height:100%;color:var(--bone);-webkit-user-select:none;user-select:none;background:#101216;margin:0;font-family:Avenir Next,PingFang SC,Microsoft YaHei,system-ui,sans-serif;overflow:hidden}#c{touch-action:none;width:100%;height:100%;display:block}.hud{z-index:5;position:fixed}.panel{background:var(--panel);border:1px solid var(--line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:6px;padding:9px 13px;box-shadow:0 10px 28px #00000061}.panel:before{content:"";background:linear-gradient(90deg,var(--gold),transparent);height:2px;margin:-9px -13px 7px;display:block}#stats{top:calc(env(safe-area-inset-top) + 10px);min-width:210px;font-size:15px;line-height:1.45;left:12px}#stats .stat{letter-spacing:.04em;align-items:center;gap:7px;display:flex}#stats .stat svg{fill:none;width:17px;height:17px;stroke:var(--gold2);stroke-width:1.7px;stroke-linejoin:round}#stats b{color:var(--gold2);font-variant-numeric:tabular-nums}.sub{color:var(--muted);letter-spacing:.06em;margin-top:2px;font-size:11.5px}.bar{background:#f2ecdd29;border-radius:2px;height:3px;margin-top:7px;overflow:hidden}.bar i{background:linear-gradient(90deg,#8a6d2f,var(--gold2));height:100%;display:block}#goal{top:calc(env(safe-area-inset-top) + 10px);text-align:right;right:12px}.brand{letter-spacing:.22em;color:var(--bone);font-size:17px;font-weight:700}.brand span{color:var(--gold2);letter-spacing:.34em;margin-left:9px;font-size:14px}button{color:var(--bone);border:1px solid var(--line);letter-spacing:.05em;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);cursor:pointer;background:#14161adb;border-radius:6px;align-items:center;gap:7px;padding:10px 15px;font-size:14px;display:inline-flex}button svg{fill:none;width:16px;height:16px;stroke:var(--gold2);stroke-width:1.7px;stroke-linecap:round;stroke-linejoin:round}button:active{border-color:var(--gold);background:#c9a24d52}button:disabled{opacity:.38}button.on{border-color:var(--gold2);color:#fff;background:#c9a24d4d}#actions{bottom:calc(env(safe-area-inset-bottom) + 16px);z-index:8;flex-wrap:wrap;justify-content:center;gap:8px;max-width:97vw;display:flex;left:50%;transform:translate(-50%)}#prompt{bottom:calc(env(safe-area-inset-bottom) + 76px);letter-spacing:.05em;text-align:center;white-space:nowrap;max-width:92vw;font-size:14.5px;left:50%;transform:translate(-50%)}#joyZone{z-index:4;touch-action:none;width:50%;height:100%;top:0;left:0}#joyBase{z-index:6;pointer-events:none;background:radial-gradient(circle,#14161a2e 0 34%,#14161a6b 70%);border:1.5px solid #c3b091bf;border-radius:50%;width:116px;height:116px;display:none;position:fixed;box-shadow:0 8px 24px #00000059,inset 0 0 0 1px #f2ecdd1a}#joyBase:before,#joyBase:after{content:"";background:#c3b09166;position:absolute}#joyBase:before{width:1px;top:9px;bottom:9px;left:50%}#joyBase:after{height:1px;top:50%;left:9px;right:9px}#joyKnob{background:radial-gradient(circle at 36% 30%,#e8dcc0,#c3b091 55%,#8f7d5c);border:1px solid #14161a8c;border-radius:50%;width:50px;height:50px;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);box-shadow:0 6px 16px #00000073}#sheet{z-index:9;background:#08090c94;justify-content:center;align-items:center;display:none;inset:0}#sheet .panel{width:min(540px,92vw);max-height:86vh;overflow:auto}#sheet h3{letter-spacing:.18em;color:var(--bone);margin:2px 0 8px;font-size:16px}#sheet h3 .cn{color:var(--gold2);letter-spacing:.3em;font-size:13px}.row{border-bottom:1px solid #c3b09133;align-items:center;gap:10px;padding:8px 0;display:flex}.row img{object-fit:cover;border:1px solid var(--line);border-radius:4px;width:46px;height:46px}.row .grow{flex:1}.row.seg{gap:8px}.row.seg button{flex:1;justify-content:center}#marker{z-index:5;pointer-events:none;border:1.5px solid var(--gold);color:var(--bone);letter-spacing:.08em;text-align:center;background:#121418e0;border-radius:999px;padding:6px 14px;font-size:13px;position:fixed;transform:translate(-50%,-130%);box-shadow:0 8px 22px #00000073}#marker b{color:var(--gold2)}#marker:after{content:"";background:var(--gold);width:1.5px;height:9px;position:absolute;bottom:-9px;left:50%}#actions button{background:linear-gradient(#2e2614eb,#121418eb);border-color:#c9a24da6;border-radius:999px}.panel{border-color:#c9a24d8c}#toast{color:var(--gold2);text-align:center;letter-spacing:.06em;z-index:10;font-size:17px;display:none;top:17%;left:50%;transform:translate(-50%)}small{color:var(--muted)}@media (max-width:640px){#stats{min-width:0;font-size:13.5px}.brand{font-size:14px}#prompt{white-space:normal}}</style>  <script type="module" crossorigin src="./assets/index-DCpXheqL.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/performanceConfigurator-DqkI6e2f.js">
+  <link rel="modulepreload" crossorigin href="./assets/devTools-DmD3AOL3.js">
+  <link rel="modulepreload" crossorigin href="./assets/logger-Cp8JTZW5.js">
+  <link rel="modulepreload" crossorigin href="./assets/shaderStore-D-XQlhUT.js">
+  <link rel="modulepreload" crossorigin href="./assets/abstractEngine-ByX5vfR6.js">
+  <link rel="modulepreload" crossorigin href="./assets/dataBuffer-C-wqV4qF.js">
+  <link rel="modulepreload" crossorigin href="./assets/thinEngine-BknpHX4R.js">
+  <link rel="modulepreload" crossorigin href="./assets/typeStore-Cu_sj2zM.js">
+  <link rel="modulepreload" crossorigin href="./assets/math.scalar.functions-JEaEAUnn.js">
+  <link rel="modulepreload" crossorigin href="./assets/math.vector-DBGr-f65.js">
+  <link rel="modulepreload" crossorigin href="./assets/math.axis-ClB6hYV6.js">
+  <link rel="modulepreload" crossorigin href="./assets/math.color-Mj0Jd5kH.js">
+  <link rel="modulepreload" crossorigin href="./assets/math.plane-DXSSZ7jd.js">
+  <link rel="modulepreload" crossorigin href="./assets/buffer-D2FMh76n.js">
+  <link rel="modulepreload" crossorigin href="./assets/renderingManager-Utya-D39.js">
+  <link rel="modulepreload" crossorigin href="./assets/math.path-DgQWH75i.js">
+  <link rel="modulepreload" crossorigin href="./assets/decorators-Tgcd47o3.js">
+  <link rel="modulepreload" crossorigin href="./assets/decorators.serialization-xJTrkU3a.js">
+  <link rel="modulepreload" crossorigin href="./assets/postprocess.vertex-YUNvmsgF.js">
+  <link rel="modulepreload" crossorigin href="./assets/effectRenderer-Cz1rP7A6.js">
+  <link rel="modulepreload" crossorigin href="./assets/guid-BXdVC_j_.js">
+  <link rel="modulepreload" crossorigin href="./assets/webRequest-E0yexucR.js">
+  <link rel="modulepreload" crossorigin href="./assets/instantiationTools-CKBVfUpk.js">
+  <link rel="modulepreload" crossorigin href="./assets/texture-c7QnSqyV.js">
+  <link rel="modulepreload" crossorigin href="./assets/cubemapToSphericalPolynomial-OpIKDTYq.js">
+  <link rel="modulepreload" crossorigin href="./assets/tools-ejAuC8K8.js">
+  <link rel="modulepreload" crossorigin href="./assets/lightConstants-Z0g7n08o.js">
+  <link rel="modulepreload" crossorigin href="./assets/pointerEvents-BbQ7WACe.js">
+  <link rel="modulepreload" crossorigin href="./assets/scene-DY3f5_Uj.js">
+  <link rel="modulepreload" crossorigin href="./assets/animation-DEhKh2pV.js">
+  <link rel="modulepreload" crossorigin href="./assets/glTFLoaderAnimation-VPi3n57e.js">
+  <link rel="modulepreload" crossorigin href="./assets/clipPlaneFragment-DgUqleVj.js">
+  <link rel="modulepreload" crossorigin href="./assets/packingFunctions-KXgj39vJ.js">
+  <link rel="modulepreload" crossorigin href="./assets/depth.fragment-Ddmar4uw.js">
+  <link rel="modulepreload" crossorigin href="./assets/clipPlaneVertex-B0yxGgQl.js">
+  <link rel="modulepreload" crossorigin href="./assets/morphTargetsVertex-BuWTt5bw.js">
+  <link rel="modulepreload" crossorigin href="./assets/instancesDeclaration-MOQuRjye.js">
+  <link rel="modulepreload" crossorigin href="./assets/pointCloudVertex-CG4ZzDkq.js">
+  <link rel="modulepreload" crossorigin href="./assets/depth.vertex-B_PTF1sx.js">
+  <link rel="modulepreload" crossorigin href="./assets/dumpTools-fqZ2Chqe.js">
+  <link rel="modulepreload" crossorigin href="./assets/environmentTextureTools-CvrDfXWZ.js">
+  <link rel="modulepreload" crossorigin href="./assets/bone-CWJnIitv.js">
+  <link rel="modulepreload" crossorigin href="./assets/abstractEngine.cubeTexture-OlAGVnqj.js">
+  <link rel="modulepreload" crossorigin href="./assets/workerPool-Dva09jEo.js">
+  <link rel="modulepreload" crossorigin href="./assets/flowGraphBlock-CzhHEWpz.js">
+  <link rel="modulepreload" crossorigin href="./assets/flowGraphAssetsContext-DmMsL-Cg.js">
+  <link rel="modulepreload" crossorigin href="./assets/flowGraphExecutionBlock-B272d09n.js">
+  <link rel="modulepreload" crossorigin href="./assets/utils-BcEhM2b_.js">
+  <link rel="modulepreload" crossorigin href="./assets/flowGraphCoordinator-DlsZsuD8.js">
+  <link rel="modulepreload" crossorigin href="./assets/flowGraphExecutionBlockWithOutSignal-C7OVjt1G.js">
+  <link rel="modulepreload" crossorigin href="./assets/flowGraphAsyncExecutionBlock-CV1VWxGm.js">
+  <link rel="modulepreload" crossorigin href="./assets/flowGraphEventBlock-BtV0MliB.js">
+  <link rel="modulepreload" crossorigin href="./assets/flowGraphGLTFDataProvider-CyyOpYoE.js">
 </head><body>
 <canvas id="c"></canvas>
+<div class="hud" id="joyZone"></div>
+<div id="joyBase"><div id="joyKnob"></div></div>
+<div id="marker"><b>含金泥沙</b> · 可淘金</div>
 <div class="hud panel" id="stats"></div><div class="hud panel" id="goal"></div>
 <div class="hud panel" id="prompt"></div><div class="hud panel" id="toast"></div>
-<div class="hud" id="joy"><div id="knob"></div></div>
 <div class="hud" id="actions"></div>
 <div class="hud" id="sheet"><div class="panel" id="sheetBody"></div></div></body></html>
